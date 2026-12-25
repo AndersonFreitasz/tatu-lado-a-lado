@@ -1,0 +1,11 @@
+# O TATU Lado a Lado
+
+Comparador de IBS e CBS da TATU. Calcula o preço de uma venda no Brasil hoje e em cada ano de 2026 a 2033.
+
+As alíquotas de CBS, IBS e do Imposto Seletivo saem da calculadora do regime regular da Receita Federal, versão 1.7.3, base V0074. O sistema não é a Receita Federal e não substitui o contador.
+
+Cobre os 26 estados e o Distrito Federal no Lucro Real, no Lucro Presumido e no Simples Nacional (uma venda, pela alíquota efetiva do DAS). Não calcula MEI, combustível por litro, cigarro nem veículo.
+
+De 2029 a 2033 a soma de CBS e IBS é projeção. O cenário padrão é a estimativa do CGIBS, 27,91%.
+
+Endereço previsto: https://erpvalor.com.br/lado-a-lado/
